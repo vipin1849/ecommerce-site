@@ -1,0 +1,30 @@
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  background-color: #fff;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.product-card p {
+  color: #007185;
+  font-weight: bold;
+}
